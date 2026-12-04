@@ -21,10 +21,13 @@
         "type": 24,
         "items": [
               {
-                  "label": "Label",
-                  "description": "Description",
+                  "label": "evil label",
+                  "description": "evil description",
                   "expanded": false,
-                  "components": []
+                  "components": {
+                      "type": 10,
+                      "content": "evil embed testing"
+                  }
               }
           ]
       },
