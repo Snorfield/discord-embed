@@ -18,6 +18,17 @@
         }
       },
       {
+        "type": 24,
+        "items": [
+              {
+                  "label": "Label",
+                  "description": "Description",
+                  "expanded": false,
+                  "components": []
+              }
+          ]
+      },
+      {
         "type": 1,
         "components": [
           {
